@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual environment
+.venv/
+venv/
+
+# Tool caches
+.pytest_cache/
+.ruff_cache/
+
+# Local Spark artefacts
+spark-warehouse/
+metastore_db/
+derby.log
+
+# Trained networks: rebuilt by the app or by scripts/evaluate_*.py
+models/
+
+# Editors, OS and local secrets
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+.env

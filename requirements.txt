@@ -1,0 +1,29 @@
+# Python 3.11 recommended (PySpark 3.5 does not support 3.13). Spark needs Java 17.
+
+# Data access
+yfinance>=0.2.40
+requests>=2.31
+lxml>=5.0
+
+# Processing
+pandas>=2.2,<3.0
+numpy>=1.26,<3.0
+scipy>=1.11
+pyspark==3.5.3
+
+# Models
+tensorflow>=2.16,<3.0
+scikit-learn>=1.4
+joblib>=1.3
+arch>=6.3                   # GARCH / GJR-GARCH estimation
+pandas_market_calendars>=4.4
+
+# UI and plotting
+streamlit>=1.50
+plotly>=5.20
+matplotlib>=3.8
+seaborn>=0.13
+
+# Development
+pytest>=8.0
+ruff>=0.6

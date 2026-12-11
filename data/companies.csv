@@ -1,0 +1,103 @@
+Ticker;Company;Industry;Sector
+ADBE;Adobe Inc.;Computer Software;Technology
+AMD;Advanced Micro Devices;Semiconductors;Technology
+ABNB;Airbnb;Diversified Commercial Services;Consumer Discretionary
+GOOGL;Alphabet Inc. (Class A);Computer Software;Communication Services
+GOOG;Alphabet Inc. (Class C);Computer Software;Communication Services
+AMZN;Amazon;Catalog/Specialty Distribution;Consumer Discretionary
+AEP;American Electric Power;Electric Utilities;Utilities
+AMGN;Amgen;Biotechnology;Health Care
+ADI;Analog Devices;Semiconductors;Technology
+AAPL;Apple Inc.;Computer Manufacturing;Technology
+AMAT;Applied Materials;Semiconductors;Technology
+APP;AppLovin;Computer Software;Technology
+ARM;Arm Holdings;Semiconductors;Technology
+ASML;ASML Holding;Industrial Machinery;Technology
+AZN;AstraZeneca;Biotechnology;Health Care
+TEAM;Atlassian;Computer Software;Technology
+ADSK;Autodesk;Computer Software;Technology
+ADP;Automatic Data Processing;Diversified Commercial Services;Industrials
+AXON;Axon Enterprise;Ordnance & Accessories;Industrials
+BKR;Baker Hughes;Oil & Gas Field Machinery;Consumer Discretionary
+BIIB;Biogen;Biotechnology;Health Care
+BKNG;Booking Holdings;Transportation Services;Consumer Discretionary
+AVGO;Broadcom;Semiconductors;Technology
+CDNS;Cadence Design Systems;Computer Software;Technology
+CDW;CDW Corporation;Retail;Technology
+CHTR;Charter Communications;Cable & Other Pay Television Services;Telecommunications
+CTAS;Cintas;Garments & Clothing;Industrials
+CSCO;Cisco;Computer Communications Equipment;Telecommunications
+CCEP;Coca-Cola Europacific Partners;Beverages;Consumer Staples
+CTSH;Cognizant;EDP Services;Technology
+CMCSA;Comcast;Cable & Other Pay Television Services;Communication Services
+CEG;Constellation Energy;Electric Utilities;Utilities
+CPRT;Copart;Retail;Consumer Discretionary
+CSGP;CoStar Group;Real Estate;Real Estate
+COST;Costco;Department/Specialty Retail Stores;Consumer Discretionary
+CRWD;CrowdStrike;Computer Software;Technology
+CSX;CSX Corporation;Railroads;Industrials
+DDOG;Datadog;Computer Software;Technology
+DXCM;DexCom;Medical/Dental Instruments;Health Care
+FANG;Diamondback Energy;Oil & Gas Production;Energy
+DASH;DoorDash;EDP Services;Technology
+EA;Electronic Arts;Miscellaneous Amusement & Recreation Services;Consumer Discretionary
+EXC;Exelon;Power Generation;Utilities
+FAST;Fastenal;Retail Building Materials;Consumer Discretionary
+FTNT;Fortinet;Computer Peripheral Equipment;Technology
+GEHC;GE HealthCare;Medical Electronics;Health Care
+GILD;Gilead Sciences;Biotechnology;Health Care
+GFS;GlobalFoundries;Semiconductors;Technology
+HON;Honeywell;Aerospace;Industrials
+IDXX;Idexx Laboratories;Biotechnology;Health Care
+INTC;Intel;Semiconductors;Technology
+INTU;Intuit;Computer Software;Technology
+ISRG;Intuitive Surgical;Industrial Specialties;Health Care
+KDP;Keurig Dr Pepper;Beverages;Consumer Staples
+KLAC;KLA Corporation;Electronic Components;Technology
+KHC;Kraft Heinz;Packaged Foods;Consumer Staples
+LRCX;Lam Research;Industrial Machinery;Technology
+LIN;Linde plc;Major Chemicals;Basic Materials
+LULU;Lululemon;Apparel;Consumer Discretionary
+MAR;Marriott International;Hotels/Resorts;Consumer Discretionary
+MRVL;Marvell Technology;Semiconductors;Technology
+MELI;Mercado Libre;Real Estate;Real Estate
+META;Meta Platforms;Computer Software;Technology
+MCHP;Microchip Technology;Semiconductors;Technology
+MU;Micron Technology;Semiconductors;Technology
+MSFT;Microsoft;Computer Software;Technology
+MSTR;MicroStrategy;Computer Software;Technology
+MDLZ;Mondelez International;Packaged Foods;Consumer Staples
+MNST;Monster Beverage;Beverages;Consumer Staples
+NFLX;Netflix, Inc.;Consumer Electronics;Consumer Discretionary
+NVDA;Nvidia;Semiconductors;Technology
+NXPI;NXP Semiconductors;Semiconductors;Technology
+ORLY;O'Reilly Automotive;Auto & Home Supply Stores;Consumer Discretionary
+ODFL;Old Dominion Freight Line;Trucking Freight/Courier Services;Industrials
+ON;Onsemi;Semiconductors;Technology
+PCAR;Paccar;Motor Vehicles;Consumer Discretionary
+PLTR;Palantir Technologies;Computer Software;Technology
+PANW;Palo Alto Networks;Computer Peripheral Equipment;Technology
+PAYX;Paychex;Diversified Commercial Services;Industrials
+PYPL;PayPal;Diversified Commercial Services;Industrials
+PDD;PDD Holdings;EDP Services;Technology
+PEP;PepsiCo;Beverages;Consumer Staples
+QCOM;Qualcomm;Broadcasting & Communications Equipment;Technology
+REGN;Regeneron Pharmaceuticals;Biotechnology;Health Care
+ROP;Roper Technologies;Computer Software;Technology
+ROST;Ross Stores;Clothing/Shoe/Accessory Stores;Consumer Discretionary
+SHOP;Shopify;Computer Software;Technology
+SOLS;Solstice Advanced Materials;;Industrials
+SBUX;Starbucks;Restaurants;Consumer Discretionary
+SNPS;Synopsys;Computer Software;Technology
+TMUS;T-Mobile US;Telecommunications Equipment;Telecommunications
+TTWO;Take-Two Interactive;Miscellaneous Amusement & Recreation Services;Consumer Discretionary
+TSLA;Tesla, Inc.;Auto Manufacturing;Industrials
+TXN;Texas Instruments;Semiconductors;Technology
+TRI;Thomson Reuters;Publishing;Consumer Discretionary
+TTD;Trade Desk (The);Computer Software;Technology
+VRSK;Verisk Analytics;Diversified Commercial Services;Industrials
+VRTX;Vertex Pharmaceuticals;Biotechnology;Health Care
+WBD;Warner Bros. Discovery;Miscellaneous Amusement & Recreation Services;Consumer Discretionary
+WDAY;Workday, Inc.;EDP Services;Technology
+XEL;Xcel Energy;Power Generation;Utilities
+ZS;Zscaler;EDP Services;Technology
